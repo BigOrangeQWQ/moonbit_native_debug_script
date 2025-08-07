@@ -1,0 +1,7 @@
+[project]
+name = "moonbit-native-debug-script"
+version = "0.1.0"
+description = "A simple lldb debugger script"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
